@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+    scroll-behavior: smooth;
+}
+body{
+    background: #111;
+    color: #f1f1f1;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10%;
+    background: #000;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.logo{
+    font-size: 22px;
+    font-weight: bold;
+    color: #fff;
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #f1f1f1;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.nav-links a:hover{
+    color: #999;
+}
+.home{
+    height: 100vh;
+    background: url(pexels-scott-lord-564881271-33339461.jpg);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.home-content h1{
+    font-size: 50px;
+    margin-bottom: 10px;
+    color: #fff;
+}
+.home-content p{
+    font-size: 18px;
+    color: #ddd;
+}
+.photos{
+    text-align: center;
+    padding: 60px 10%;
+    background: #1a1a1a;
+}
+.photos h2{
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+.gallery img{
+    width: 100%;
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3;
+}
+.gallery img:hover{
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.6)
+}
+.contact{
+    padding: 60px 10%;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    background:#111;
+}
+.contact h2{
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+form{
+    display :  flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: auto;
+}
+form input, form textarea{
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+}
+form input, form textarea{
+    background: #222;
+    color: #f1f1f1;
+}
+form button{
+    padding: 12px;
+    background: #444;
+    color: #fff;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+form button:hover{
+    background: #666;
+}
+footer{
+    background: #000;
+    color: #999;
+    text-align: center;
+    padding: 20px 10%;
+}
+footer .socials{
+    margin-top: 10px;
+}
+footer .socials a{
+    margin: 0 10px;
+    color: #f1f1f1;
+    font-size: 20px;
+    transition: 0.3s;
+}
+footer .socials a:hover{
+    color: #999;
+}
+
